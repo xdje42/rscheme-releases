@@ -1,2 +1,5 @@
 # rscheme-releases
-Rscheme release tarballs
+
+This repo contains Rscheme releases with the intent to use them
+to bootstrap Rscheme for github CI runs.
+
